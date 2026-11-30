@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-11-25",
+  "updatedOn": "2026-11-30",
   "siteUrl": "https://linsunhome.github.io",
   "email": "lincharliesun@gmail.com",
   "github": "https://github.com/linsunhome",
@@ -452,6 +452,8 @@
         "en": "TinyR1-32B-Preview, later safety models, and separate media reports are kept as distinct records."
       },
       "relatedMedia": [
+        "https://mp.weixin.qq.com/s/rADxwBPzm0At6gP8JimgRw",
+        "https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g",
         "https://cs.pku.edu.cn/info/1263/3601.htm",
         "https://mp.weixin.qq.com/s/KKUc6AGeizPELOYZayAb5w"
       ],
@@ -779,6 +781,7 @@
         "en": "Only public project, paper, and appraisal evidence is shown; internal production metrics remain outside the site."
       },
       "relatedMedia": [
+        "https://mp.weixin.qq.com/s/gH2DFmclejuoC01Ej_LCtw",
         "https://mp.weixin.qq.com/s/VeuOzpS06h_PDxW_oGIapw",
         "https://news.southcn.com/node_17a07e5926/e1570938be.shtml",
         "https://k.sina.com.cn/article_2674405451_9f68304b019015of2.html",
@@ -1279,6 +1282,51 @@
     }
   ],
   "media": [
+    {
+      "id": "media-paperagent-reasoning-skills-2026",
+      "kind": "institutional-news",
+      "title": "Skills驱动推理新范式，清华&北大：Token立省59%，准确率不降反升",
+      "source": "PaperAgent",
+      "date": "2026-04-29",
+      "sourceDate": "2026-04-29",
+      "url": "https://mp.weixin.qq.com/s/rADxwBPzm0At6gP8JimgRw",
+      "relation": "PaperAgent 解读论文《Thinking with Reasoning Skills: Fewer Tokens, More Accuracy》，文末作者名单列出 Lin Sun。",
+      "verification": "live-body",
+      "checkedOn": "2026-11-30",
+      "featured": false,
+      "en": "Skills-driven reasoning: Tsinghua and Peking University cut tokens by 59% without reducing accuracy",
+      "relationEn": "PaperAgent explains “Thinking with Reasoning Skills: Fewer Tokens, More Accuracy” and lists Lin Sun among the authors."
+    },
+    {
+      "id": "media-qbitai-scf-rkl-2026",
+      "kind": "institutional-news",
+      "title": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能力｜NeurIPS'26",
+      "source": "量子位",
+      "date": "2026-11-28",
+      "sourceDate": "2026-11-28",
+      "url": "https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g",
+      "relation": "量子位报道论文《Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging》，介绍 SCF-RKL 稀疏互补融合方法，并列出 Lin Sun 为作者。",
+      "verification": "live-body",
+      "checkedOn": "2026-11-30",
+      "featured": false,
+      "en": "No retraining for model merging: 360 and PKU combine complementary abilities with 5.43% of parameters | NeurIPS '26",
+      "relationEn": "QbitAI reports “Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging,” describing SCF-RKL and naming Lin Sun as an author."
+    },
+    {
+      "id": "media-qbitai-triplay-2026",
+      "kind": "institutional-news",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL'26",
+      "source": "量子位",
+      "date": "2026-11-29",
+      "sourceDate": "2026-11-29",
+      "url": "https://mp.weixin.qq.com/s/gH2DFmclejuoC01Ej_LCtw",
+      "relation": "量子位报道论文《TriPlay-RL》，介绍红队、蓝队与评估者协同的安全训练闭环，并列出 Lin Sun 为作者。",
+      "verification": "live-body",
+      "checkedOn": "2026-11-30",
+      "featured": false,
+      "en": "Attack success rate drops from 98.2% to 0.2%: 360 and PKU expose gaming in safety training | ACL '26",
+      "relationEn": "QbitAI reports “TriPlay-RL,” describing a red-team, blue-team, and evaluator safety-training loop and naming Lin Sun as an author."
+    },
     {
       "id": "media-chaoyang-beijing-awards-2025",
       "kind": "institutional-news",
@@ -2045,6 +2093,60 @@
     }
   ],
   "news": [
+    {
+      "id": "news-qbitai-triplay-2026",
+      "type": "media",
+      "date": "2026-11-29",
+      "title": {
+        "zh": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL'26",
+        "en": "Attack success rate drops from 98.2% to 0.2%: 360 and PKU expose gaming in safety training | ACL '26"
+      },
+      "text": {
+        "zh": "量子位报道论文《TriPlay-RL》，介绍红队、蓝队与评估者协同的安全训练闭环。",
+        "en": "QbitAI reports “TriPlay-RL,” a safety-training loop that jointly evolves red-team, blue-team, and evaluator roles."
+      },
+      "url": "https://mp.weixin.qq.com/s/gH2DFmclejuoC01Ej_LCtw",
+      "source": {
+        "zh": "量子位",
+        "en": "QbitAI"
+      }
+    },
+    {
+      "id": "news-qbitai-scf-rkl-2026",
+      "type": "media",
+      "date": "2026-11-28",
+      "title": {
+        "zh": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能力｜NeurIPS'26",
+        "en": "No retraining for model merging: 360 and PKU combine complementary abilities with 5.43% of parameters | NeurIPS '26"
+      },
+      "text": {
+        "zh": "量子位报道论文《Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging》，介绍 SCF-RKL 稀疏互补融合方法。",
+        "en": "QbitAI reports “Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging” and its SCF-RKL sparse complementary fusion method."
+      },
+      "url": "https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g",
+      "source": {
+        "zh": "量子位",
+        "en": "QbitAI"
+      }
+    },
+    {
+      "id": "news-paperagent-reasoning-skills-2026",
+      "type": "media",
+      "date": "2026-04-29",
+      "title": {
+        "zh": "Skills驱动推理新范式，清华&北大：Token立省59%，准确率不降反升",
+        "en": "Skills-driven reasoning: Tsinghua and Peking University cut tokens by 59% without reducing accuracy"
+      },
+      "text": {
+        "zh": "PaperAgent 解读论文《Thinking with Reasoning Skills: Fewer Tokens, More Accuracy》，介绍技能卡片驱动的推理方法。",
+        "en": "PaperAgent explains “Thinking with Reasoning Skills: Fewer Tokens, More Accuracy” and its skill-card approach to reasoning."
+      },
+      "url": "https://mp.weixin.qq.com/s/rADxwBPzm0At6gP8JimgRw",
+      "source": {
+        "zh": "PaperAgent",
+        "en": "PaperAgent"
+      }
+    },
     {
       "id": "news-beijing-award-coverage-2026",
       "type": "media",
