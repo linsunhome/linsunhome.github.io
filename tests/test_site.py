@@ -73,8 +73,8 @@ class SiteContractTests(unittest.TestCase):
                 self.assertIn(f'<meta property="og:url" content="{expected}">', content)
         for route in ("publications/index.html", "en/publications/index.html"):
             content = (ROOT / route).read_text()
-            self.assertEqual(content.count('class="paper-row"'), 30, route)
-            self.assertEqual(content.count('class="corresponding-author"'), 18, route)
+            self.assertEqual(content.count('class="paper-row"'), 31, route)
+            self.assertEqual(content.count('class="corresponding-author"'), 19, route)
             self.assertNotIn('class="paper-summary"', content)
             for badge in ("共同作者", "第一作者", "已发表", "Co-author", "First author", "Published"):
                 self.assertNotIn(f'>{badge}</span>', content)

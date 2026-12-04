@@ -7,6 +7,23 @@
   ],
   "items": [
     {
+      "id": "media-cnr-triplay-scf-2026",
+      "kind": "institutional-news",
+      "title": "360两项研究入选国际顶会，推动大模型安全训练与能力融合",
+      "source": "央广网",
+      "year": 2026,
+      "date": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "url": "https://tech.cnr.cn/techgd/20261130/t20261130_527887866.shtml",
+      "status": "live-content-reviewed",
+      "relation": "央广网报道孙林团队联合北京大学团队的两项研究：发表于 ACL 2026 的 TriPlay-RL 安全训练方法，以及入选 NeurIPS 2026 的 SCF-RKL 模型融合方法。",
+      "verification": "live-body",
+      "checkedOn": "2026-12-04",
+      "liveLinkVerified": true,
+      "publish": true,
+      "featured": false
+    },
+    {
       "id": "media-qbitai-triplay-2026",
       "kind": "institutional-news",
       "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL'26",

@@ -97,6 +97,7 @@ VENUE_NAMES = {
     "SMC": "IEEE International Conference on Systems, Man, and Cybernetics",
     "Acta Automatica Sinica": "Acta Automatica Sinica",
     "Expert Systems with Applications": "Expert Systems with Applications",
+    "Data Science and Engineering": "Data Science and Engineering",
 }
 
 

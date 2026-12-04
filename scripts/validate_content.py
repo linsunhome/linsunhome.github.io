@@ -90,8 +90,8 @@ def validate(root: Path) -> list[str]:
                 issues.append(f"project {item.get('id')}: missing bilingual figure caption")
 
     paper_rows = scholar.get("papers", [])
-    if len(paper_rows) != 30:
-        issues.append(f"scholar snapshot: expected 30 papers, got {len(paper_rows)}")
+    if len(paper_rows) != scholar.get("publicationCount", len(paper_rows)):
+        issues.append(f"scholar snapshot: expected {scholar.get('publicationCount', len(paper_rows))} papers, got {len(paper_rows)}")
     paper_titles = {paper.get("title") for paper in paper_rows}
     if paper_titles != set(metadata):
         issues.append("publication metadata keys do not match the Scholar snapshot")

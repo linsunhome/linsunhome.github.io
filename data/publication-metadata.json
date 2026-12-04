@@ -496,5 +496,25 @@
     ],
     "correspondingAuthor": true,
     "correspondingEvidence": "Correspondence footnote in the paper PDF"
+  },
+  "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models": {
+    "id": "paper-31",
+    "topic": "safety",
+    "status": "published",
+    "role": "co-author",
+    "preprintYear": null,
+    "publicationYear": 2026,
+    "paperUrl": "https://link.springer.com/article/10.1007/s41019-026-00364-8",
+    "officialUrls": [
+      "https://doi.org/10.1007/s41019-026-00364-8",
+      "https://link.springer.com/article/10.1007/s41019-026-00364-8"
+    ],
+    "officialUrl": "https://doi.org/10.1007/s41019-026-00364-8",
+    "evidence": [
+      "https://link.springer.com/article/10.1007/s41019-026-00364-8",
+      "Springer author and publication metadata verified 2026-12-04"
+    ],
+    "correspondingAuthor": true,
+    "correspondingEvidence": "Springer article author information lists correspondence to Tong Yang, Lin Sun, or Xiangzheng Zhang."
   }
 }

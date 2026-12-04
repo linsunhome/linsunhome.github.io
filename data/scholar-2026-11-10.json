@@ -8,13 +8,14 @@
     "researchInterest": "large language model",
     "url": "https://scholar.google.com/citations?user=b8yMN1MAAAAJ"
   },
-  "publicationCount": 30,
+  "publicationCount": 31,
   "aggregateMetrics": null,
   "notes": [
     "Source capture date was not supplied; sourceReceivedDate records receipt in this conversation.",
     "Blank citation fields remain null.",
     "The source citation marker 9* is preserved without interpretation.",
-    "Author lists are expanded from the supplied Scholar records and public paper metadata where Scholar used an ellipsis."
+    "Author lists are expanded from the supplied Scholar records and public paper metadata where Scholar used an ellipsis.",
+    "The Springer Nature article “From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models” was added from the user-provided DOI link and verified on 2026-12-04."
   ],
   "papers": [
     {
@@ -253,6 +254,14 @@
       "title": "Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging",
       "authors": "W Lin, L Sun, Q Shi, A Yuan, Y Tian, Z Wang, G Zhao, X Zhang, T Yang",
       "venue": "NeurIPS 2026",
+      "scholarYear": 2026,
+      "citations": null,
+      "citationLabel": null
+    },
+    {
+      "title": "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models",
+      "authors": "Y Ma, A Yuan, Y Zong, Z Liu, Z Tan, W Yu, Z Lv, Y Zhu, T Yang, B Cui, Y Li, Y Wang, L Sun, X Zhang",
+      "venue": "Data Science and Engineering, 1-70",
       "scholarYear": 2026,
       "citations": null,
       "citationLabel": null

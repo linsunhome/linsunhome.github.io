@@ -6,6 +6,7 @@
 
 | 类型 | 日期 | 标题 / 主题 | 来源 | 与主页的关系 | 链接 |
 | --- | --- | --- | --- | --- | --- |
+| 机构新闻 | 2026-11-30 | 360两项研究入选国际顶会，推动大模型安全训练与能力融合 | 央广网 | 报道孙林团队联合北京大学团队的 TriPlay-RL 与 SCF-RKL 两项研究，分别入选 ACL 2026 和 NeurIPS 2026 | [页面](https://tech.cnr.cn/techgd/20261130/t20261130_527887866.shtml) |
 | 机构新闻 | 2026-11-29 | 98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL'26 | 量子位 | 论文《TriPlay-RL》报道，介绍红队、蓝队与评估者协同的安全训练闭环，并列出 Lin Sun 为作者 | [页面](https://mp.weixin.qq.com/s/gH2DFmclejuoC01Ej_LCtw) |
 | 机构新闻 | 2026-11-28 | 合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能力｜NeurIPS'26 | 量子位 | 论文《Beyond Parameter Arithmetic》报道，介绍 SCF-RKL 稀疏互补融合方法，并列出 Lin Sun 为作者 | [页面](https://mp.weixin.qq.com/s/mmDeRb0UpInqUI7tkBPf0g) |
 | 机构新闻 | 2026-04-29 | Skills驱动推理新范式，清华&北大：Token立省59%，准确率不降反升 | PaperAgent | 论文《Thinking with Reasoning Skills: Fewer Tokens, More Accuracy》解读，文末作者名单列出 Lin Sun | [页面](https://mp.weixin.qq.com/s/rADxwBPzm0At6gP8JimgRw) |
