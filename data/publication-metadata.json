@@ -485,17 +485,20 @@
     "status": "published",
     "role": "co-author",
     "preprintYear": null,
-    "publicationYear": null,
+    "publicationYear": 2026,
     "paperUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
     "officialUrls": [
-      "https://openreview.net/pdf?id=swWyB0I1Tq"
+      "https://openreview.net/pdf?id=swWyB0I1Tq",
+      "https://neurips.cc/virtual/2026/loc/sydney/poster/149097"
     ],
     "officialUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
     "evidence": [
-      "https://openreview.net/pdf?id=swWyB0I1Tq"
+      "https://openreview.net/pdf?id=swWyB0I1Tq",
+      "https://neurips.cc/virtual/2026/loc/sydney/poster/149097"
     ],
     "correspondingAuthor": true,
-    "correspondingEvidence": "User-confirmed corresponding-author status for the OpenReview final version (2026-12-07)."
+    "correspondingEvidence": "User-confirmed corresponding-author status for the OpenReview final version (2026-12-07).",
+    "authorOrderEvidence": "https://neurips.cc/virtual/2026/loc/sydney/poster/149097"
   },
   "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models": {
     "id": "paper-31",

@@ -15,7 +15,8 @@
     "Blank citation fields remain null.",
     "The source citation marker 9* is preserved without interpretation.",
     "Author lists are expanded from the supplied Scholar records and public paper metadata where Scholar used an ellipsis.",
-    "The Springer Nature article “From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models” was added from the user-provided DOI link and verified on 2026-12-04."
+    "The Springer Nature article “From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models” was added from the user-provided DOI link and verified on 2026-12-04.",
+    "SCF-RKL author order updated from the official NeurIPS 2026 poster page on 2026-12-07; Lin Sun is the final author."
   ],
   "papers": [
     {
@@ -252,7 +253,7 @@
     },
     {
       "title": "Beyond Parameter Arithmetic: Sparse Complementary Fusion for Distribution-Aware Model Merging",
-      "authors": "W Lin, L Sun, Q Shi, A Yuan, Y Tian, Z Wang, G Zhao, X Zhang, T Yang",
+      "authors": "W Lin, Q Shi, A Yuan, Y Tian, Z Wang, G Zhao, X Zhang, T Yang, L Sun",
       "venue": "NeurIPS 2026",
       "scholarYear": 2026,
       "citations": null,
