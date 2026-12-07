@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-07",
   "siteUrl": "https://linsunhome.github.io",
   "email": "lincharliesun@gmail.com",
   "github": "https://github.com/linsunhome",
@@ -429,7 +429,7 @@
             "zh": "SCF-RKL 论文",
             "en": "SCF-RKL paper"
           },
-          "url": "https://doi.org/10.48550/arxiv.2602.11717"
+          "url": "https://openreview.net/pdf?id=swWyB0I1Tq"
         }
       ],
       "tags": [
@@ -695,7 +695,7 @@
               "65.33"
             ]
           ],
-          "sourceUrl": "https://doi.org/10.48550/arxiv.2602.11717",
+          "sourceUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
           "sourceLabel": {
             "zh": "Beyond Parameter Arithmetic · Table 1 / Figure 9",
             "en": "Beyond Parameter Arithmetic · Table 1 / Figure 9"
@@ -706,7 +706,7 @@
               "zh": "SCF-RKL：推理模型、安全模型与融合模型的跨基准比较",
               "en": "SCF-RKL: reasoning, safety, and merged models across benchmarks"
             },
-            "sourceUrl": "https://doi.org/10.48550/arxiv.2602.11717",
+            "sourceUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
             "sourceLabel": {
               "zh": "Beyond Parameter Arithmetic · Figure 9",
               "en": "Beyond Parameter Arithmetic · Figure 9"

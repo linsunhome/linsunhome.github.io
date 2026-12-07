@@ -486,16 +486,16 @@
     "role": "co-author",
     "preprintYear": null,
     "publicationYear": null,
-    "paperUrl": null,
+    "paperUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
     "officialUrls": [
-      "https://doi.org/10.48550/arxiv.2602.11717"
+      "https://openreview.net/pdf?id=swWyB0I1Tq"
     ],
-    "officialUrl": "https://doi.org/10.48550/arxiv.2602.11717",
+    "officialUrl": "https://openreview.net/pdf?id=swWyB0I1Tq",
     "evidence": [
-      "https://doi.org/10.48550/arxiv.2602.11717"
+      "https://openreview.net/pdf?id=swWyB0I1Tq"
     ],
     "correspondingAuthor": true,
-    "correspondingEvidence": "Correspondence footnote in the paper PDF"
+    "correspondingEvidence": "User-confirmed corresponding-author status for the OpenReview final version (2026-12-07)."
   },
   "From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models": {
     "id": "paper-31",
